@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LuWeb — Simple Site</title>
+    <meta name="description" content="A simple website scaffold for static hosting." />
+    <meta name="theme-color" content="#0ea5e9" />
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-row">
+        <a class="brand" href="/">LuWeb</a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home" class="container">
+      <section class="hero">
+        <h1>Welcome to LuWeb</h1>
+        <p>You’re looking at a minimal, production-ready static website scaffold. Deploy it anywhere.</p>
+        <a class="button" href="#about">Learn more</a>
+      </section>
+
+      <section id="about" class="section">
+        <h2>About</h2>
+        <p>Replace this content and styles to make it yours. You can host this static site on GitHub Pages, Netlify, Vercel, or any static web host.</p>
+      </section>
+
+      <section id="contact" class="section">
+        <h2>Contact</h2>
+        <p>Questions? <a href="mailto:you@example.com">Email us</a>.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <small>© <span id="year"></span> LuWeb</small>
+      </div>
+    </footer>
+
+    <script src="assets/script.js" defer></script>
+  </body>
+  </html>
+
